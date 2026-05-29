@@ -1,0 +1,111 @@
+/* FORM SECTION */
+
+#divform{
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FFF0F5;
+}
+
+/* FORM CARD */
+
+#prodform{
+
+    width: 360px;
+
+    background-color: white;
+
+    padding: 28px;
+
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* HEADING */
+
+#prodform h1{
+
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+
+    color: #222;
+}
+
+/* INPUTS */
+
+#prodform input,
+#prodform select{
+
+    width: 100%;
+
+    height: 42px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    padding-left: 14px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    background-color: #fafafa;
+
+    box-sizing: border-box;   /* IMPORTANT */
+}
+
+/* FOCUS EFFECT */
+
+#prodform input:focus,
+#prodform select:focus{
+
+    border-color: #DEB887;
+
+    background-color: white;
+}
+
+/* BUTTON */
+
+#inpbtn{
+
+    width: 100%;
+
+    height: 44px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: black;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-sizing: border-box;   /* IMPORTANT */
+}
+
+#inpbtn:hover{
+
+    background-color: #de281e;
+}

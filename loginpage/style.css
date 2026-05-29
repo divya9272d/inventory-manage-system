@@ -1,0 +1,72 @@
+ #login-page{
+            height:600px;
+            width:100%;
+            background-color: #FFF0F5;
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+             margin:auto;
+            text-align:center;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+#logo{
+     height:80px;
+     width:100%;
+    background-color: #FFF0F5;
+
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    margin:auto;
+    text-align:center;  
+    padding-top:30px;
+        
+   
+}
+button {
+            margin-top:50px;
+            margin-left:20px;
+            margin-right:20px;
+            height:50px;
+            width:100px;
+            box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+            background-color:#090908;
+            color: white;
+            border:none;
+            font-weight: 300;
+            cursor:pointer;
+            transition: all 0.3s ease; 
+            border-radius:10px;
+            
+        }
+
+        button:hover {
+            background-color:#d22017; 
+            transform: scale(1.1);
+            box-shadow: rgba(0, 0, 0, 0.3) 0px 10px 20px; 
+        }
+#admin-div,#emp-div,#user-div{
+    height: 300px;
+    width: 250px;
+    padding: 20px;
+    background-color: #FFF0F5;
+    border-radius: 12px;
+    /* box-shadow: 0 4px 6px rgba(0,0,0,0.1); */
+   box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px;
+    /* box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px; */
+    transition: all 0.3s ease; 
+    cursor: pointer;
+}
+
+
+#admin-div:hover,#emp-div:hover,#user-div:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px #00000033; 
+    background-color: #FFF0F5; 
+}
+#img{
+    height: 250px;
+    width: 300px;
+}
+
+

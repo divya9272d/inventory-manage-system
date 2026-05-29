@@ -1,0 +1,466 @@
+{
+  "products": [
+    {
+      "id": "5",
+      "name": "HP Pavilion",
+      "brand": "HP",
+      "category": "laptop",
+      "price": 58999,
+      "quantity": 7,
+      "description": "HP gaming laptop",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+    },
+    {
+      "id": "6",
+      "name": "Dell Inspiron",
+      "brand": "Dell",
+      "category": "laptop",
+      "price": 55999,
+      "quantity": 9,
+      "description": "Dell office laptop",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+    },
+    {
+      "id": "7",
+      "name": "Boat Rockerz",
+      "brand": "Boat",
+      "category": "headphones",
+      "price": 1999,
+      "quantity": 20,
+      "description": "Wireless headphones",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    },
+    {
+      "id": "9",
+      "name": "JBL Tune 760",
+      "brand": "JBL",
+      "category": "headphones",
+      "price": 5999,
+      "quantity": 11,
+      "description": "Bass boosted headphones",
+      "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb"
+    },
+    {
+      "id": "10",
+      "name": "Samsung Smart TV",
+      "brand": "Samsung",
+      "category": "tv",
+      "price": 45999,
+      "quantity": 6,
+      "description": "4K Ultra HD TV",
+      "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6"
+    },
+    {
+      "id": "12",
+      "name": "Mi LED TV",
+      "brand": "Xiaomi",
+      "category": "tv",
+      "price": 32999,
+      "quantity": 7,
+      "description": "Affordable smart TV",
+      "image": "https://images.unsplash.com/photo-1601944179066-29786cb9d32a"
+    },
+    {
+      "id": "13",
+      "name": "Canon EOS 1500D",
+      "brand": "Canon",
+      "category": "camera",
+      "price": 42999,
+      "quantity": 5,
+      "description": "DSLR camera",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32"
+    },
+    {
+      "id": "14",
+      "name": "Sony Alpha A7",
+      "brand": "Sony",
+      "category": "camera",
+      "price": 129999,
+      "quantity": 2,
+      "description": "Mirrorless professional camera",
+      "image": "https://images.unsplash.com/photo-1502920917128-1aa500764ce7"
+    },
+    {
+      "id": "15",
+      "name": "Nikon D5600",
+      "brand": "Nikon",
+      "category": "camera",
+      "price": 55999,
+      "quantity": 4,
+      "description": "Photography DSLR camera",
+      "image": "https://images.unsplash.com/photo-1495707902641-75cac588d2e9"
+    },
+    {
+      "id": "16",
+      "name": "Apple Watch",
+      "brand": "Apple",
+      "category": "watch",
+      "price": 34999,
+      "quantity": 10,
+      "description": "Smart watch",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+    },
+    {
+      "id": "17",
+      "name": "Noise Smartwatch",
+      "brand": "Noise",
+      "category": "watch",
+      "price": 4999,
+      "quantity": 18,
+      "description": "Fitness smartwatch",
+      "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d"
+    },
+    {
+      "id": "18",
+      "name": "Fire-Boltt Ninja",
+      "brand": "Fire-Boltt",
+      "category": "watch",
+      "price": 2999,
+      "quantity": 15,
+      "description": "Budget smartwatch",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12"
+    },
+    {
+      "id": "19",
+      "name": "Logitech Mouse",
+      "brand": "Logitech",
+      "category": "accessories",
+      "price": 1499,
+      "quantity": 25,
+      "description": "Wireless mouse",
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db"
+    },
+    {
+      "id": "20",
+      "name": "Mechanical Keyboard",
+      "brand": "Redragon",
+      "category": "accessories",
+      "price": 3499,
+      "quantity": 13,
+      "description": "RGB gaming keyboard",
+      "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae"
+    },
+    {
+      "id": "21",
+      "name": "ASUS Router",
+      "brand": "ASUS",
+      "category": "network",
+      "price": 6999,
+      "quantity": 9,
+      "description": "High speed WiFi router",
+      "image": "https://images.unsplash.com/photo-1647427060118-4911c9821b82"
+    },
+    {
+      "id": "22",
+      "name": "TP-Link Router",
+      "brand": "TP-Link",
+      "category": "network",
+      "price": 2999,
+      "quantity": 16,
+      "description": "Dual band router",
+      "image": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5"
+    },
+    {
+      "id": "23",
+      "name": "Sandisk SSD",
+      "brand": "Sandisk",
+      "category": "storage",
+      "price": 5999,
+      "quantity": 14,
+      "description": "1TB SSD storage",
+      "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704"
+    },
+    {
+      "id": "24",
+      "name": "WD Hard Disk",
+      "brand": "Western Digital",
+      "category": "storage",
+      "price": 4499,
+      "quantity": 12,
+      "description": "External hard disk",
+      "image": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58"
+    },
+    {
+      "id": "25",
+      "name": "Mi Power Bank",
+      "brand": "Xiaomi",
+      "category": "accessories",
+      "price": 1999,
+      "quantity": 22,
+      "description": "20000mAh power bank",
+      "image": "https://images.unsplash.com/photo-1587033411391-5d9e51cce126"
+    },
+    {
+      "id": "26",
+      "name": "Realme Buds",
+      "brand": "Realme",
+      "category": "headphones",
+      "price": 2499,
+      "quantity": 17,
+      "description": "Wireless earbuds",
+      "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1"
+    },
+    {
+      "id": "27",
+      "name": "Gaming Monitor",
+      "brand": "Acer",
+      "category": "monitor",
+      "price": 15999,
+      "quantity": 6,
+      "description": "144Hz gaming monitor",
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf"
+    },
+    {
+      "id": "28",
+      "name": "BenQ Monitor",
+      "brand": "BenQ",
+      "category": "monitor",
+      "price": 12999,
+      "quantity": 7,
+      "description": "Full HD monitor",
+      "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7"
+    },
+    {
+      "id": "29",
+      "name": "Bluetooth Speaker",
+      "brand": "Boat",
+      "category": "speaker",
+      "price": 3499,
+      "quantity": 19,
+      "description": "Portable speaker",
+      "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d"
+    },
+    {
+      "id": "30",
+      "name": "Marshall Speaker",
+      "brand": "Marshall",
+      "category": "speaker",
+      "price": 14999,
+      "quantity": 5,
+      "description": "Premium bluetooth speaker",
+      "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439"
+    },
+    {
+      "products": [
+        {
+          "id": 31,
+          "name": "iPhone 15",
+          "brand": "Apple",
+          "category": "mobile",
+          "price": 79999,
+          "quantity": 12,
+          "description": "Apple flagship smartphone",
+          "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569"
+        },
+        {
+          "id": 32,
+          "name": "Galaxy S24",
+          "brand": "Samsung",
+          "category": "mobile",
+          "price": 74999,
+          "quantity": 10,
+          "description": "Samsung premium phone",
+          "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf"
+        },
+        {
+          "id": 33,
+          "name": "OnePlus 12",
+          "brand": "OnePlus",
+          "category": "mobile",
+          "price": 64999,
+          "quantity": 8,
+          "description": "Fast performance mobile",
+          "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+        },
+        {
+          "id": 34,
+          "name": "Realme GT",
+          "brand": "Realme",
+          "category": "mobile",
+          "price": 34999,
+          "quantity": 15,
+          "description": "Gaming smartphone",
+          "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97"
+        },
+        {
+          "id": 35,
+          "name": "MacBook Air",
+          "brand": "Apple",
+          "category": "laptop",
+          "price": 99999,
+          "quantity": 5,
+          "description": "Lightweight laptop",
+          "image": "https://images.unsplash.com/photo-1517336714739-489689fd1ca8"
+        },
+        {
+          "id": 36,
+          "name": "HP Pavilion",
+          "brand": "HP",
+          "category": "laptop",
+          "price": 58999,
+          "quantity": 7,
+          "description": "HP gaming laptop",
+          "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+        },
+        {
+          "id": 37,
+          "name": "Dell Inspiron",
+          "brand": "Dell",
+          "category": "laptop",
+          "price": 55999,
+          "quantity": 9,
+          "description": "Dell office laptop",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+        },
+        {
+          "id": 38,
+          "name": "Lenovo IdeaPad",
+          "brand": "Lenovo",
+          "category": "laptop",
+          "price": 48999,
+          "quantity": 6,
+          "description": "Student laptop",
+          "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+        },
+        {
+          "id": 39,
+          "name": "Boat Rockerz",
+          "brand": "Boat",
+          "category": "headphones",
+          "price": 1999,
+          "quantity": 20,
+          "description": "Wireless headphones",
+          "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+        },
+        {
+          "id": 40,
+          "name": "Sony XM5",
+          "brand": "Sony",
+          "category": "headphones",
+          "price": 24999,
+          "quantity": 4,
+          "description": "Noise cancelling headphones",
+          "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944"
+        },
+        {
+          "id": 41,
+          "name": "JBL Tune",
+          "brand": "JBL",
+          "category": "headphones",
+          "price": 5999,
+          "quantity": 11,
+          "description": "Bass boosted headphones",
+          "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb"
+        },
+        {
+          "id": 42,
+          "name": "Realme Buds",
+          "brand": "Realme",
+          "category": "headphones",
+          "price": 2499,
+          "quantity": 17,
+          "description": "Wireless earbuds",
+          "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1"
+        },
+        {
+          "id": 43,
+          "name": "Samsung Smart TV",
+          "brand": "Samsung",
+          "category": "tv",
+          "price": 45999,
+          "quantity": 6,
+          "description": "4K Ultra HD TV",
+          "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6"
+        },
+        {
+          "id": 44,
+          "name": "LG OLED TV",
+          "brand": "LG",
+          "category": "tv",
+          "price": 89999,
+          "quantity": 3,
+          "description": "OLED display TV",
+          "image": "https://images.unsplash.com/photo-1461151304267-38535e780c79"
+        },
+        {
+          "id": 45,
+          "name": "Mi LED TV",
+          "brand": "Xiaomi",
+          "category": "tv",
+          "price": 32999,
+          "quantity": 7,
+          "description": "Affordable smart TV",
+          "image": "https://images.unsplash.com/photo-1601944179066-29786cb9d32a"
+        },
+        {
+          "id": 46,
+          "name": "Sony Bravia",
+          "brand": "Sony",
+          "category": "tv",
+          "price": 69999,
+          "quantity": 5,
+          "description": "Premium smart TV",
+          "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1"
+        },
+        {
+          "id": 47,
+          "name": "Canon EOS",
+          "brand": "Canon",
+          "category": "camera",
+          "price": 42999,
+          "quantity": 5,
+          "description": "DSLR camera",
+          "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32"
+        },
+        {
+          "id": 48,
+          "name": "Sony Alpha",
+          "brand": "Sony",
+          "category": "camera",
+          "price": 129999,
+          "quantity": 2,
+          "description": "Mirrorless camera",
+          "image": "https://images.unsplash.com/photo-1502920917128-1aa500764ce7"
+        }
+      ],
+      "id": "MuCQFVGWQoc"
+    },
+    {
+      "name": "",
+      "brand": "",
+      "category": "none",
+      "price": "",
+      "quantity": "",
+      "image": "",
+      "description": "",
+      "availability": "",
+      "id": "spVSWrpBD4g"
+    },
+    {
+      "name": "",
+      "brand": "",
+      "category": "none",
+      "price": "",
+      "quantity": "",
+      "image": "",
+      "description": "",
+      "availability": "",
+      "id": "rE1ijHvqyZY"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "",
+      "mobileNumber": "",
+      "productPurchased": "",
+      "quantityOrdered": 0,
+      "totalAmount": 0,
+      "deliveryAddress": "",
+      "paymentStatus": "Paid",
+      "orderStatus": "Pending",
+      "id": "3XRopb2enxM"
+    }
+  ],
+  "category": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

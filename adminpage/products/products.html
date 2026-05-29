@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Electro Mart</title>
+
+  <link rel="stylesheet" href="./products.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav id="navbar">
+
+    <div class="logo">
+      <h1>TECHNOVA</h1>
+    </div>
+
+    <div class="nav-links">
+
+      <a href="./forms/add.html">
+        <button>Add Product</button>
+      </a>
+
+      <a href="./forms/update.html">
+        <button>Update</button>
+      </a>
+
+      <a href="../admin.html">
+        <button class="back-btn">⬅ Back</button>
+      </a>
+
+    </div>
+
+  </nav>
+
+
+  <!-- CONTROLS -->
+
+  <div id="controls">
+
+    <input type="text" id="searchInp" placeholder="Search Products">
+
+    <select id="sortSelect">
+      <option value="">Sort Price</option>
+      <option value="low">Low To High</option>
+      <option value="high">High To Low</option>
+    </select>
+
+    <select id="filterSelect">
+      <option value="">Filter Category</option>
+      <option value="mobile">Mobile</option>
+      <option value="laptop">Laptop</option>
+      <option value="tv">TV</option>
+      <option value="camera">Camera</option>
+      <option value="watch">Watch</option>
+      <option value="speaker">Speaker</option>
+      <option value="headphones">Headphones</option>
+      <option value="monitor">Monitor</option>
+      <option value="accessories">Accessories</option>
+    </select>
+
+  </div>
+
+
+  <!-- PRODUCTS -->
+
+  <div id="container"></div>
+
+
+  <!-- PAGINATION -->
+
+  <div id="pagination">
+
+    <button id="prevBtn">Previous</button>
+
+    <span id="pageNumber">1</span>
+
+    <button id="nextBtn">Next</button>
+
+  </div>
+
+  <script src="./products.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>Employee Order Dashboard</title>
+
+  <link rel="stylesheet" href="./order.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Employee Order Dashboard</h1> 
+     <button id="logoutBtn">Logout</button>
+  
+
+  </header>
+
+
+
+  <!-- ADD ORDER BUTTON -->
+
+  <button id="openAddModal" class="add-btn">
+
+    Add Order
+
+  </button>
+
+
+
+
+
+  <!-- SEARCH FILTER SORT -->
+
+  <div class="controls">
+
+    <input type="text"
+      id="searchInput"
+      placeholder="Search Customer / Product">
+
+
+
+
+    <select id="filterStatus">
+
+      <option value="">
+        Filter Order Status
+      </option>
+
+      <option value="Pending">
+        Pending
+      </option>
+
+      <option value="Delivered">
+        Delivered
+      </option>
+
+      <option value="Cancelled">
+        Cancelled
+      </option>
+
+    </select>
+
+
+
+
+
+    <select id="filterPayment">
+
+      <option value="">
+        Filter Payment
+      </option>
+
+      <option value="Paid">
+        Paid
+      </option>
+
+      <option value="Unpaid">
+        Unpaid
+      </option>
+
+    </select>
+
+
+
+
+
+    <select id="sortAmount">
+
+      <option value="">
+        Sort Amount
+      </option>
+
+      <option value="low">
+        Low To High
+      </option>
+
+      <option value="high">
+        High To Low
+      </option>
+
+    </select>
+
+  </div>
+
+
+
+
+
+  <!-- TABLE -->
+
+  <table>
+
+    <thead>
+
+      <tr>
+
+        <th>Customer</th>
+
+        <th>Mobile</th>
+
+        <th>Product</th>
+
+        <th>Quantity</th>
+
+        <th>Total</th>
+
+        <th>Address</th>
+
+        <th>Payment</th>
+
+        <th>Status</th>
+
+        <th>Actions</th>
+
+      </tr>
+
+    </thead>
+
+    <tbody id="orderTable"></tbody>
+
+  </table>
+
+
+
+
+
+  <!-- ADD MODAL -->
+
+  <div id="addModal" class="modal">
+
+    <div class="modal-content">
+
+      <span id="closeAddModal"
+        class="close-btn">
+
+        &times;
+
+      </span>
+
+      <h2>Add Order</h2>
+
+      <form id="orderForm">
+
+        <input type="text"
+          id="customerName"
+          placeholder="Customer Name">
+
+        <input type="text"
+          id="mobileNumber"
+          placeholder="Mobile Number">
+
+        <input type="text"
+          id="productPurchased"
+          placeholder="Product Purchased">
+
+        <input type="number"
+          id="quantityOrdered"
+          placeholder="Quantity Ordered">
+
+        <input type="number"
+          id="totalAmount"
+          placeholder="Total Amount">
+
+        <input type="text"
+          id="deliveryAddress"
+          placeholder="Delivery Address">
+
+
+
+
+
+        <select id="paymentStatus">
+
+          <option value="Paid">
+            Paid
+          </option>
+
+          <option value="Unpaid">
+            Unpaid
+          </option>
+
+        </select>
+
+
+
+
+
+        <select id="orderStatus">
+
+          <option value="Pending">
+            Pending
+          </option>
+
+          <option value="Delivered">
+            Delivered
+          </option>
+
+          <option value="Cancelled">
+            Cancelled
+          </option>
+
+        </select>
+
+
+
+
+
+        <button type="submit">
+
+          Add Order
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+
+
+
+  <!-- EDIT MODAL -->
+
+  <div id="editModal" class="modal">
+
+    <div class="modal-content">
+
+      <span id="closeModal"
+        class="close-btn">
+
+        &times;
+
+      </span>
+
+      <h2>Edit Order</h2>
+
+      <form id="editForm">
+
+        <input type="text"
+          id="editCustomerName"
+          placeholder="Customer Name"
+          required>
+
+        <input type="text"
+          id="editMobileNumber"
+          placeholder="Mobile Number"
+          required>
+
+        <input type="text"
+          id="editProductPurchased"
+          placeholder="Product Purchased"
+          required>
+
+        <input type="number"
+          id="editQuantityOrdered"
+          placeholder="Quantity Ordered"
+          required>
+
+        <input type="number"
+          id="editTotalAmount"
+          placeholder="Total Amount"
+          required>
+
+        <input type="text"
+          id="editDeliveryAddress"
+          placeholder="Delivery Address"
+          required>
+
+
+
+
+
+        <select id="editPaymentStatus">
+
+          <option value="Paid">
+            Paid
+          </option>
+
+          <option value="Unpaid">
+            Unpaid
+          </option>
+
+        </select>
+
+
+
+
+
+        <select id="editOrderStatus">
+
+          <option value="Pending">
+            Pending
+          </option>
+
+          <option value="Delivered">
+            Delivered
+          </option>
+
+          <option value="Cancelled">
+            Cancelled
+          </option>
+
+        </select>
+
+
+
+
+
+        <button type="submit">
+
+          Update Order
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+
+  <script src="./order.js"></script>
+
+</body>
+
+</html>

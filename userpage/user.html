@@ -1,0 +1,90 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>USER</title>
+
+  <link rel="stylesheet" href="./user.css">
+</head>
+<body>
+
+  <div class="navbar">
+
+    <h1>🛒 TECHNOVA</h1>
+
+    <button onclick="logout()" id="logoutBtn">
+        Logout
+    </button>
+
+</div>
+  
+
+  <!-- FILTERS -->
+  <div class="top-section">
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="Search Products..." />
+
+    <!-- Category -->
+    <select id="categoryFilter">
+      <option value="">All Categories</option>
+      <option value="Mobile">Mobile</option>
+      <option value="Laptop">Laptop</option>
+      <option value="Accessories">Accessories</option>
+      <option value="Smart Watch">Smart Watch</option>
+    </select>
+
+    <!-- Brand -->
+    <select id="brandFilter">
+      <option value="">All Brands</option>
+      <option value="Samsung">Samsung</option>
+      <option value="Apple">Apple</option>
+      <option value="HP">HP</option>
+      <option value="Lenovo">Lenovo</option>
+    </select>
+
+    <!-- Price -->
+    <select id="priceFilter">
+      <option value="">All Prices</option>
+      <option value="0-5000">₹0 - ₹5000</option>
+      <option value="5000-20000">₹5000 - ₹20000</option>
+      <option value="20000+">₹20000+</option>
+    </select>
+
+    <!-- Stock -->
+    
+
+    <!-- Sorting -->
+    <select id="sortFilter">
+      <option value="">Sort By</option>
+
+      <option value="priceLow">Price Low to High</option>
+      <option value="priceHigh">Price High to Low</option>
+
+      <option value="nameAZ">Product Name A-Z</option>
+      <option value="nameZA">Product Name Z-A</option>
+
+      <option value="stockHigh">Highest Stock First</option>
+
+      <option value="newest">Newest Products</option>
+    </select>
+
+
+  </div>
+
+  <!-- PRODUCTS -->
+  <div id="container"></div>
+
+  <!-- PAGINATION -->
+  <div id="pagination"></div>
+
+  
+   
+
+  <script src="./user.js"></script>
+
+</body>
+</html>

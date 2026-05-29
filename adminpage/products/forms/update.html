@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./update.css">
+</head>
+<body>
+
+  <div id="upform">
+
+    <input type="text" id="userid" placeholder="Enter productid you want to update">
+
+      <button onclick="getuserdata()">
+          FETCH
+         </button>
+
+    <form action="" id="updateprod">
+      <h1>Update-Product</h1>
+
+      <input type="text" name="pname" placeholder="Add product name">
+
+      <input type="text" name="pbrand" placeholder="Add product brand">
+
+      <select name="pcategory">
+        <option value="none">Select</option>
+        <option value="men">MEN</option>
+        <option value="women">WOMEN</option>
+        <option value="electronics">ELECTRONICS</option>
+        <option value="kids">KIDS</option>
+        <option value="general">GENERAL</option>
+      </select>
+
+      <input type="number" name="pprice" placeholder="Enter price of product">
+
+      <input type="number" name="pquantity" placeholder="Enter quantity of product">
+
+      <input type="url" name="pimage" placeholder="Enter link of image">
+
+      <input type="text" name="pdescription" placeholder="Enter description of product">
+
+      <select name="pavail">
+        <option value="">SELECT</option>
+        <option value="available">Available</option>
+        <option value="unavailable">Not Available</option>
+      </select>
+
+      <button type="submit">
+        Update 
+      </button>
+
+    </form>
+
+  </div>
+
+  <script src="./update.js"></script>
+
+</body>
+</html>
